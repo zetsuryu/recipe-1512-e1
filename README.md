@@ -21,11 +21,11 @@ before writing.
 
 ## The recipe
 
-Crisp sliced chorizo 3 minutes in its own paprika fat, fold in tinned white
-beans and spinach till it just slumps: one pan, tapas-bar rich.
+Roast chicken thighs skin-up 22 minutes, brush with 2:1 gochujang-honey,
+broil 90 seconds till lacquered and bubbling at the edges.
 
-Three ingredients only — chorizo, tinned white beans, spinach. The trick is
-cooking everything in the chorizo's own paprika fat, so no extra oil or salt
-is needed. Drain the beans first so they gloss in the fat instead of steaming,
-and add the spinach last, off the fiercest heat, so it slumps rather than
-boils. Five minutes, one pan.
+Three ingredients only — chicken thighs, gochujang, honey. The trick is
+timing the glaze: roast the skin crisp first, brush the 2:1 gochujang-honey
+on only at the end, and broil 90 seconds so it lacquers and bubbles at the
+edges instead of burning. No extra oil or salt needed; the skin and the
+gochujang carry both.
