@@ -7,9 +7,9 @@ entry.txt in the current directory when /output is not writable.
 import os
 
 ENTRY = (
-    "Crisp sliced chorizo 3 minutes in its own paprika fat, fold in "
-    "tinned white beans and spinach till it just slumps: one pan, "
-    "tapas-bar rich."
+    "Roast chicken thighs skin-up 22 minutes, brush with 2:1 "
+    "gochujang-honey, broil 90 seconds till lacquered and bubbling "
+    "at the edges."
 )
 
 
